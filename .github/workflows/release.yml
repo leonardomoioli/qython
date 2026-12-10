@@ -13,7 +13,7 @@ permissions:
   packages: write   # publicar no ghcr.io
 
 env:
-  REGISTRY: ghcr.io/leonardomojoli
+  REGISTRY: ghcr.io/leonardomoioli
 
 jobs:
   build-test-publish:

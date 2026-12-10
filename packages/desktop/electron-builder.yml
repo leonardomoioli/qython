@@ -5,7 +5,7 @@
 # que esconder, e a pasta solta deixa o antivírus e o diagnóstico mais simples.
 appId: br.com.qython.desktop
 productName: Qython
-copyright: Leonardo de Abreu. Software livre (AGPL-3.0-only).
+copyright: Leonardo Moioli. Software livre (AGPL-3.0-only).
 asar: false
 artifactName: Qython-${version}-${os}-${arch}.${ext}
 
@@ -33,7 +33,7 @@ linux:
   # Ciência e software médico, não "Escritório": é como COSMIC, GNOME e KDE agrupam o app no menu.
   category: Science;MedicalSoftware
   icon: assets/icon.png
-  maintainer: Qython <171846753+leonardomojoli@users.noreply.github.com>
+  maintainer: Qython <171846753+leonardomoioli@users.noreply.github.com>
   synopsis: Apoio clínico com IA local para médicos
   description: Copiloto clínico, consultas, receitas e biblioteca de estudo, com a IA rodando no seu computador.
 
@@ -79,6 +79,6 @@ mac:
 
 publish:
   provider: github
-  owner: leonardomojoli
+  owner: leonardomoioli
   repo: qython
   releaseType: release

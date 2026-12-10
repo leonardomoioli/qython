@@ -6,7 +6,7 @@
   "private": true,
   "type": "module",
   "main": "src/main.js",
-  "author": "Leonardo de Abreu",
+  "author": "Leonardo Moioli",
   "scripts": {
     "start": "electron .",
     "test": "node --test \"test/*.test.js\"",
@@ -23,10 +23,10 @@
     "electron-updater": "^6.8.11"
   },
   "productName": "Qython",
-  "homepage": "https://github.com/leonardomojoli/qython",
+  "homepage": "https://github.com/leonardomoioli/qython",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/leonardomojoli/qython.git",
+    "url": "git+https://github.com/leonardomoioli/qython.git",
     "directory": "packages/desktop"
   },
   "desktopName": "qython.desktop"

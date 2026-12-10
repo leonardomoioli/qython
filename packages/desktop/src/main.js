@@ -203,8 +203,8 @@ function buildMenu() {
         click: (item) => setAutoUpdate(item.checked),
       }] : []),
       { label: 'Abrir a pasta de logs', click: () => shell.openPath(paths.logs) },
-      { label: 'Reportar um problema…', click: () => shell.openExternal('https://github.com/leonardomojoli/qython/issues/new?template=problema.yml') },
-      { label: 'Código-fonte e documentação', click: () => shell.openExternal('https://github.com/leonardomojoli/qython') },
+      { label: 'Reportar um problema…', click: () => shell.openExternal('https://github.com/leonardomoioli/qython/issues/new?template=problema.yml') },
+      { label: 'Código-fonte e documentação', click: () => shell.openExternal('https://github.com/leonardomoioli/qython') },
     ] },
   ];
   Menu.setApplicationMenu(Menu.buildFromTemplate(template));

@@ -16,7 +16,7 @@ Quem distribuir o Qython, modificado ou não, ou o disponibilizar a usuários po
 2. nos "Avisos Legais Apropriados" que a interface mostra ao usuário (no Qython, a seção **Sobre o Qython**
    do app web e do celular): o nome *Qython*, o aviso de direitos autorais, a indicação de que o programa é
    software livre sob a AGPL-3.0 e **sem garantia**, o endereço do código-fonte original
-   (<https://github.com/leonardomojoli/qython>) e a frase **"Baseado no Qython"**.
+   (<https://github.com/leonardomoioli/qython>) e a frase **"Baseado no Qython"**.
 
 Quem modifica pode acrescentar os próprios avisos ao lado desses, mas não pode removê-los nem escondê-los.
 
@@ -49,7 +49,7 @@ any use**, commercial or not, nor forking; they only ask for credit and clarity 
    users over a network, must keep the copyright and license notices in the source files and in `NOTICE`, and
    keep, in the Appropriate Legal Notices shown by the user interface (in Qython, the *About Qython* section):
    the name *Qython*, the copyright notice, the statement that it is free software under the AGPL-3.0 with no
-   warranty, the address of the original source code (<https://github.com/leonardomojoli/qython>) and the
+   warranty, the address of the original source code (<https://github.com/leonardomoioli/qython>) and the
    phrase **"Based on Qython"** (*"Baseado no Qython"*). You may add your own notices next to them, not remove
    or hide them.
 2. **Origin (§7(c)).** You must not present a modified version as the original Qython, or as made, approved or

@@ -45,7 +45,7 @@ services:
   backend:
     # Com "image" e "build" juntos, o compose tenta baixar a imagem primeiro e
     # só compila se ela não existir no registro (ou se pedirem --build).
-    image: ghcr.io/leonardomojoli/qython-backend:${QYTHON_VERSION:-latest}
+    image: ghcr.io/leonardomoioli/qython-backend:${QYTHON_VERSION:-latest}
     build:
       context: .
       dockerfile: Dockerfile
@@ -104,7 +104,7 @@ services:
       --access-logfile - --error-logfile - backend.main:app"
 
   web:
-    image: ghcr.io/leonardomojoli/qython-web:${QYTHON_VERSION:-latest}
+    image: ghcr.io/leonardomoioli/qython-web:${QYTHON_VERSION:-latest}
     build:
       context: .
       dockerfile: packages/web/Dockerfile
@@ -139,7 +139,7 @@ services:
   # Transcrição local (faster-whisper). WHISPER_MODEL no .env troca o modelo; o
   # padrão large-v3-turbo usa ~1 GB de RAM depois da primeira transcrição.
   whisper:
-    image: ghcr.io/leonardomojoli/qython-backend:${QYTHON_VERSION:-latest}
+    image: ghcr.io/leonardomoioli/qython-backend:${QYTHON_VERSION:-latest}
     restart: unless-stopped
     env_file: .env
     command: uvicorn backend.whisper_server:app --host 0.0.0.0 --port 8002 --timeout-keep-alive 75
@@ -149,7 +149,7 @@ services:
   # Busca da biblioteca: embeddings multilíngues (multilingual-e5-base) e reranker, em ONNX (sem torch).
   # Os modelos vêm dentro da imagem; ~1 GB de RAM.
   embedder:
-    image: ghcr.io/leonardomojoli/qython-backend:${QYTHON_VERSION:-latest}
+    image: ghcr.io/leonardomoioli/qython-backend:${QYTHON_VERSION:-latest}
     restart: unless-stopped
     command: uvicorn --factory backend.embed_onnx:build_app --host 0.0.0.0 --port 8003 --timeout-keep-alive 75
 

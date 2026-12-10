@@ -17,7 +17,7 @@ from backend.security import get_password_hash
 # Dados do Administrador
 ADMIN_EMAIL = "you@example.com"
 ADMIN_PASSWORD = "BeautifulOswaldo1!"
-ADMIN_FULL_NAME = "Leonardo Abreu"
+ADMIN_FULL_NAME = "Leonardo Moioli"
 ADMIN_PHONE = "00000000000"
 ADMIN_OCCUPATION = "Administrator"
 

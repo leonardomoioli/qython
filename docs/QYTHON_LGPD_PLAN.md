@@ -2,7 +2,7 @@
 
 > **Status:** Plano para implementação faseada
 > **Data:** 27 de Maio de 2026 (substitui dependência de Latreo para compliance)
-> **Owner:** Olympos Group SAS
+> **Owner:** Leonardo Moioli
 > **Escopo:** Compliance LGPD do Qython resolvido internamente, sem depender de Latreo
 > **Doc complementar:** `docs/LATREO_INTEGRATION_PROPOSAL.md` (verificação médica é o ÚNICO uso do Latreo)
 
@@ -578,7 +578,7 @@ Pra avaliar após Fase 2 em produção:
 | 5 | Dados de paciente: sempre anonimização (Art. 11 §2º II f cobre uso primário, sem termo individual) | 2026-05-27 |
 | 6 | PII redaction inline (opção 3) — descarta se confiança < 0.8 | 2026-05-27 |
 | 7 | Storage clínico no Qython com field-level encryption | 2026-05-27 |
-| 8 | Encarregado/DPO: fundador (Leonardo Abreu) | 2026-05-27 |
+| 8 | Encarregado/DPO: mantenedor (Leonardo Moioli) | 2026-05-27 |
 | 9 | Sem advogado externo no curto prazo — operar com templates + DPAs auto-aplicáveis | 2026-05-27 |
 | 10 | **Soberania de dados:** toda stack de privacy roda 100% no servidor Qython. Libs open-source locais (Presidio, anonymeter) OK. SaaS externos de privacy proibidos. Dados nunca saem para serviços geridos por terceiros — exceto LLMs operacionais com PII redactada antes. | 2026-05-27 |
 

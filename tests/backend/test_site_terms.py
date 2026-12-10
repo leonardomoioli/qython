@@ -60,14 +60,14 @@ def test_paginas_se_ligam_e_a_landing_liga_para_as_duas():
 def test_politica_de_privacidade_diz_o_essencial():
     texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", ler("privacy-policy", "index.html")))
     for trecho in ("Controlador dos dados dos pacientes", "PubMed", "Google Drive", "COPILOT_PUBMED=0",
-                   "Leonardo de Abreu", "não usa cookies", "relato privado"):
+                   "Leonardo Moioli", "não usa cookies", "relato privado"):
         assert trecho in texto, f"a política precisa dizer: {trecho}"
 
 
 def test_politica_de_assinatura_e_honesta_e_completa():
     html = ler("code-signing-policy", "index.html")
     texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html))
-    for trecho in ("Code signing policy", "não são assinados", "SHA-256", "sha256sum", "Get-FileHash", "Leonardo de Abreu",
+    for trecho in ("Code signing policy", "não são assinados", "SHA-256", "sha256sum", "Get-FileHash", "Leonardo Moioli",
                    "aprovação manual", "construído a partir do código-fonte", "Procurar atualizações automaticamente",
                    "política de privacidade", "desinstalador"):
         assert trecho in texto, f"a política de assinatura precisa dizer: {trecho}"

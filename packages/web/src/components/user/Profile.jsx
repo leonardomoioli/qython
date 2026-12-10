@@ -29,7 +29,7 @@ import { faRoute, faCertificate, faImage, faStamp, faUpload, faTrash, faShieldAl
 
 import { WEB_URL as BASE_URL } from '../../config';
 
-const REPO_URL = 'https://github.com/leonardomojoli/qython';
+const REPO_URL = 'https://github.com/leonardomoioli/qython';
 
 // Componente para a aba de Conquistas (pode ser movido para seu próprio arquivo)
 const AchievementsSection = ({ achievements }) => {
@@ -373,7 +373,7 @@ function Profile({ isSidebarOpen }) {
               </h4>
               <p className={styles.infoDescription}>
                 Qython é software livre sob a licença GNU AGPL-3.0 (somente a versão 3). Copyright © 2024–2026
-                Leonardo de Abreu. Este programa não tem garantia de qualquer tipo. Não é dispositivo médico e não
+                Leonardo Moioli. Este programa não tem garantia de qualquer tipo. Não é dispositivo médico e não
                 substitui o julgamento clínico.
               </p>
               <div className={styles.logoActions}>

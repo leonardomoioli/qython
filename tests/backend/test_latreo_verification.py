@@ -15,7 +15,7 @@ import sys
 import time
 
 # Import the backend as the `qython.backend` package (mirrors the other scripts
-# in tests/backend). project root is .../olympos, package dir is .../olympos/qython.
+# in tests/backend). project root is parent Workspace, package dir is .../qython.
 project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 sys.path.insert(0, project_root)
 

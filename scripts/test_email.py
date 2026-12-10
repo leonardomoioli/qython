@@ -19,7 +19,7 @@ def main():
     # Envia email de teste
     email = "you@example.com"
     token = "TEST_TOKEN_12345"
-    user_name = "Leonardo de Abreu"
+    user_name = "Leonardo Moioli"
     lang = "pt"
     
     print(f"Enviando email de teste para: {email}")
