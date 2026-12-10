@@ -7,7 +7,7 @@ redistribuir o código nos termos da AGPL, inclusive num fork seu.
 
 ## O que ajuda
 
-- **Problemas e ideias** vão para as [issues](https://github.com/leonardomojoli/qython/issues/new/choose).
+- **Problemas e ideias** vão para as [issues](https://github.com/leonardomoioli/qython/issues/new/choose).
   Procure antes se já existe uma. Descreva o comportamento esperado e como reproduzir; evite colar código
   pronto como solução.
 - **Relatos de uso real** dizem mais sobre o que falta do que qualquer lista: conte o que tentou e o que

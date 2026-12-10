@@ -27,7 +27,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # numa pré-release do próprio repositório; conferidos por SHA-256.
 ENV QYTHON_OCR_MODELS=/opt/qython/ocr-models
 RUN mkdir -p "$QYTHON_OCR_MODELS" \
-    && base=https://github.com/leonardomojoli/qython/releases/download/ocr-models-ppocrv6-v3.10.0 \
+    && base=https://github.com/leonardomoioli/qython/releases/download/ocr-models-ppocrv6-v3.10.0 \
     && curl -fsSL --retry 3 -o "$QYTHON_OCR_MODELS/PP-OCRv6_det_medium.onnx" "$base/PP-OCRv6_det_medium.onnx" \
     && curl -fsSL --retry 3 -o "$QYTHON_OCR_MODELS/PP-OCRv6_rec_medium.onnx" "$base/PP-OCRv6_rec_medium.onnx" \
     && cd "$QYTHON_OCR_MODELS" \

@@ -104,7 +104,7 @@ def renderizar():
   <footer>
     <a href="/">Início</a>
     <a href="/privacy-policy/">Política de privacidade</a>
-    <a href="https://github.com/leonardomojoli/qython/blob/main/LICENSE">Licença AGPL-3.0</a>
+    <a href="https://github.com/leonardomoioli/qython/blob/main/LICENSE">Licença AGPL-3.0</a>
   </footer>
 </body>
 </html>

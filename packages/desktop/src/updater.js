@@ -68,8 +68,8 @@ export async function startUpdater(o) {
   autoUpdater.on('update-available', (info) => {
     o.log.info(`Versão ${info.version} disponível.`);
     if (!policy.autoDownload) {
-      o.notify('Qython: versão nova', `A versão ${info.version} saiu. Baixe em github.com/leonardomojoli/qython/releases.`);
-      o.openExternal(`https://github.com/leonardomojoli/qython/releases/tag/v${info.version}`);
+      o.notify('Qython: versão nova', `A versão ${info.version} saiu. Baixe em github.com/leonardomoioli/qython/releases.`);
+      o.openExternal(`https://github.com/leonardomoioli/qython/releases/tag/v${info.version}`);
     }
   });
   autoUpdater.on('update-downloaded', (info) => {

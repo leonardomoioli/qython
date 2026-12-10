@@ -2,8 +2,8 @@
 
 > Vale para as versões do Qython publicadas a partir da 1.3.0.
 
-*Qython* e os logotipos do projeto identificam o software mantido por Leonardo de Abreu em
-<https://github.com/leonardomojoli/qython>. A licença do código (AGPL-3.0 e [termos adicionais](TERMOS-ADICIONAIS.md))
+*Qython* e os logotipos do projeto identificam o software mantido por Leonardo Moioli em
+<https://github.com/leonardomoioli/qython>. A licença do código (AGPL-3.0 e [termos adicionais](TERMOS-ADICIONAIS.md))
 deixa você usar, modificar e redistribuir o código; **não** transfere o nome nem o logotipo.
 
 ## O que você pode fazer sem pedir
@@ -11,7 +11,7 @@ deixa você usar, modificar e redistribuir o código; **não** transfere o nome 
 - Dizer que usa, ensina ou dá suporte ao Qython, e que algo é "compatível com o Qython", sem sugerir que o
   projeto aprovou ou apoia o seu serviço.
 - Redistribuir, **sem alterar**, as versões oficiais publicadas em
-  <https://github.com/leonardomojoli/qython/releases>, mantendo o nome e os avisos.
+  <https://github.com/leonardomoioli/qython/releases>, mantendo o nome e os avisos.
 - Citar o projeto em artigos, aulas, vídeos e documentação.
 
 ## O que exige outro nome
@@ -26,4 +26,4 @@ deixa você usar, modificar e redistribuir o código; **não** transfere o nome 
 
 ## Dúvidas
 
-Abra uma [issue](https://github.com/leonardomojoli/qython/issues/new/choose) ou escreva ao mantenedor.
+Abra uma [issue](https://github.com/leonardomoioli/qython/issues/new/choose) ou escreva ao mantenedor.

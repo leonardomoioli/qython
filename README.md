@@ -43,7 +43,7 @@ certificado. Leia a seção [Aviso clínico](#aviso-clínico).
 
 ### App para o computador (o caminho mais simples)
 
-Baixe o instalador na [página da versão mais recente](https://github.com/leonardomojoli/qython/releases/latest)
+Baixe o instalador na [página da versão mais recente](https://github.com/leonardomoioli/qython/releases/latest)
 (role até a lista *Assets*): `.exe` para Windows, `.dmg` para Mac com chip Apple, `.deb` ou
 `AppImage` para Linux. No primeiro uso, um assistente escolhe a IA conforme a memória do computador e
 baixa os modelos (uns 17 GB). A IA padrão pede 32 GB de RAM; com menos, o assistente avisa e você escolhe.
@@ -60,7 +60,7 @@ Para instalar num servidor ou numa rede, você precisa de [Docker](https://docs.
 [llama.cpp](https://github.com/ggml-org/llama.cpp) com o Gemma 4 26B-A4B.
 
 ```bash
-git clone https://github.com/leonardomojoli/qython.git
+git clone https://github.com/leonardomoioli/qython.git
 cd qython
 cp .env.example .env
 ```
@@ -202,7 +202,7 @@ e [`docs/IOS_BUILD.md`](docs/IOS_BUILD.md).
 
 O Qython é software livre, escrito e mantido por uma única pessoa. **Não aceita
 pull requests**; problemas, ideias e relatos de uso vão por
-[issues](https://github.com/leonardomojoli/qython/issues/new/choose) (veja
+[issues](https://github.com/leonardomoioli/qython/issues/new/choose) (veja
 [`CONTRIBUTING.md`](CONTRIBUTING.md)). A licença continua permitindo usar,
 estudar, modificar e redistribuir o código, inclusive num fork.
 

@@ -25,7 +25,7 @@
     </div>
 
     <h2>1. De onde vêm os instaladores</h2>
-    <p>Os instaladores (Windows <code>.exe</code>, macOS <code>.dmg</code> e <code>.zip</code>, Linux <code>.deb</code> e <code>AppImage</code>) e o aplicativo Android (<code>.apk</code>) só são publicados na <a href="https://github.com/leonardomojoli/qython/releases">página de versões do projeto no GitHub</a>. Cada um é construído a partir do código-fonte público, no GitHub Actions, quando uma versão é marcada. O roteiro do build está no repositório, em <a href="https://github.com/leonardomojoli/qython/blob/main/.github/workflows/desktop-release.yml"><code>desktop-release.yml</code></a> e <a href="https://github.com/leonardomojoli/qython/blob/main/.github/workflows/release.yml"><code>release.yml</code></a>. Não há outro lugar oficial para baixar o Qython: arquivo de qualquer outro endereço não é do projeto.</p>
+    <p>Os instaladores (Windows <code>.exe</code>, macOS <code>.dmg</code> e <code>.zip</code>, Linux <code>.deb</code> e <code>AppImage</code>) e o aplicativo Android (<code>.apk</code>) só são publicados na <a href="https://github.com/leonardomoioli/qython/releases">página de versões do projeto no GitHub</a>. Cada um é construído a partir do código-fonte público, no GitHub Actions, quando uma versão é marcada. O roteiro do build está no repositório, em <a href="https://github.com/leonardomoioli/qython/blob/main/.github/workflows/desktop-release.yml"><code>desktop-release.yml</code></a> e <a href="https://github.com/leonardomoioli/qython/blob/main/.github/workflows/release.yml"><code>release.yml</code></a>. Não há outro lugar oficial para baixar o Qython: arquivo de qualquer outro endereço não é do projeto.</p>
 
     <h2>2. Como conferir um download</h2>
     <p>A página de cada versão mostra, ao lado de cada arquivo, o seu <strong>SHA-256</strong> (a coluna <em>Digest</em>). Calcule o do arquivo que você baixou e compare:</p>
@@ -34,10 +34,10 @@
       <li><strong>macOS:</strong> <code>shasum -a 256 Qython-*.dmg</code></li>
       <li><strong>Windows (PowerShell):</strong> <code>Get-FileHash .\Qython-*-win-x64.exe -Algorithm SHA256</code></li>
     </ul>
-    <p>Se os valores forem diferentes, não abra o arquivo: baixe de novo e, se continuar diferente, <a href="https://github.com/leonardomojoli/qython/security/advisories/new">avise em relato privado</a>.</p>
+    <p>Se os valores forem diferentes, não abra o arquivo: baixe de novo e, se continuar diferente, <a href="https://github.com/leonardomoioli/qython/security/advisories/new">avise em relato privado</a>.</p>
 
     <h2>3. Quem decide o que é publicado</h2>
-    <p>O Qython é mantido por uma pessoa, <strong>Leonardo de Abreu</strong> (<a href="https://github.com/leonardomojoli">github.com/leonardomojoli</a>), que escreve o código, revisa e aprova cada versão. O projeto não aceita contribuições de outras pessoas no código (veja o <a href="https://github.com/leonardomojoli/qython/blob/main/CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a>), então nenhuma alteração entra numa versão sem passar por essa mesma pessoa.</p>
+    <p>O Qython é mantido por uma pessoa, <strong>Leonardo Moioli</strong> (<a href="https://github.com/leonardomoioli">github.com/leonardomoioli</a>), que escreve o código, revisa e aprova cada versão. O projeto não aceita contribuições de outras pessoas no código (veja o <a href="https://github.com/leonardomoioli/qython/blob/main/CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a>), então nenhuma alteração entra numa versão sem passar por essa mesma pessoa.</p>
 
     <h2>4. Regras da assinatura de código</h2>
     <p>Quando os instaladores forem assinados, valem estas regras:</p>
@@ -46,14 +46,14 @@
       <li>Cada versão assinada exige aprovação manual do mantenedor antes da assinatura.</li>
       <li>O nome do produto é <em>Qython</em> e a versão é a mesma em todos os arquivos da versão.</li>
       <li>A chave privada de assinatura não fica em computador do projeto, e o nome de quem assina é mostrado nesta página.</li>
-      <li>Componentes e modelos de terceiros que vêm junto (por exemplo, os modelos de IA) mantêm a licença e a autoria originais, como diz o arquivo <a href="https://github.com/leonardomojoli/qython/blob/main/NOTICE"><code>NOTICE</code></a>.</li>
+      <li>Componentes e modelos de terceiros que vêm junto (por exemplo, os modelos de IA) mantêm a licença e a autoria originais, como diz o arquivo <a href="https://github.com/leonardomoioli/qython/blob/main/NOTICE"><code>NOTICE</code></a>.</li>
     </ul>
 
     <h2>5. Privacidade e instalação</h2>
     <p>O Qython não tem telemetria. As conexões que o programa faz estão listadas na <a href="/privacy-policy/">política de privacidade</a>. A consulta periódica por versão nova (ao GitHub, no Windows, no macOS e no AppImage) você desliga em <em>Ajuda</em> → <em>Procurar atualizações automaticamente</em>; o <code>.deb</code> nunca faz essa consulta. O instalador do Windows instala só para o seu usuário, tem desinstalador, e nunca apaga os dados dos pacientes ao desinstalar.</p>
 
     <h2>6. Problemas</h2>
-    <p>Se você achar que um arquivo publicado foi adulterado ou que o programa faz algo que esta página não descreve, <a href="https://github.com/leonardomojoli/qython/security/advisories/new">abra um relato privado</a>.</p>
+    <p>Se você achar que um arquivo publicado foi adulterado ou que o programa faz algo que esta página não descreve, <a href="https://github.com/leonardomoioli/qython/security/advisories/new">abra um relato privado</a>.</p>
 
     <p class="aviso">O Qython é software livre sob a licença AGPL-3.0 e uma ferramenta de apoio ao estudo e à documentação. Não é dispositivo médico e não substitui o julgamento clínico.</p>
   </main>
@@ -61,7 +61,7 @@
     <a href="/">Início</a>
     <a href="/privacy-policy/">Privacidade</a>
     <a href="/terms-of-use/">Termo de uso</a>
-    <a href="https://github.com/leonardomojoli/qython/blob/main/LICENSE">Licença AGPL-3.0</a>
+    <a href="https://github.com/leonardomoioli/qython/blob/main/LICENSE">Licença AGPL-3.0</a>
   </footer>
 </body>
 </html>

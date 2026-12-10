@@ -26,7 +26,7 @@ texto das perguntas, das consultas e dos documentos não sai da máquina.
 
 ## 1. App desktop
 
-Baixe o instalador da página de [releases](https://github.com/leonardomojoli/qython/releases):
+Baixe o instalador da página de [releases](https://github.com/leonardomoioli/qython/releases):
 
 - **Windows:** instalador `.exe` (NSIS). Instala só para o seu usuário, sem pedir administrador, e
   **nunca apaga os dados dos pacientes ao desinstalar**.
@@ -91,7 +91,7 @@ Você precisa de [Docker](https://docs.docker.com/get-docker/) e de uma máquina
 4) e a transcrição.
 
 ```bash
-git clone https://github.com/leonardomojoli/qython.git
+git clone https://github.com/leonardomoioli/qython.git
 cd qython
 cp .env.example .env
 ```

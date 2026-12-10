@@ -110,10 +110,10 @@ Cadastrar no GitHub. Cada `gh secret set` sem `--body` lê o valor do
 terminal, então a senha não fica no histórico do shell:
 
 ```bash
-base64 -w0 qython-release.keystore | gh secret set ANDROID_KEYSTORE_BASE64 --repo leonardomojoli/qython
-gh secret set ANDROID_KEYSTORE_PASSWORD --repo leonardomojoli/qython
-gh secret set ANDROID_KEY_ALIAS --repo leonardomojoli/qython --body qython
-gh secret set ANDROID_KEY_PASSWORD --repo leonardomojoli/qython
+base64 -w0 qython-release.keystore | gh secret set ANDROID_KEYSTORE_BASE64 --repo leonardomoioli/qython
+gh secret set ANDROID_KEYSTORE_PASSWORD --repo leonardomoioli/qython
+gh secret set ANDROID_KEY_ALIAS --repo leonardomoioli/qython --body qython
+gh secret set ANDROID_KEY_PASSWORD --repo leonardomoioli/qython
 ```
 
 `ANDROID_KEY_PASSWORD` recebe a mesma senha do keystore. Depois de conferir o
